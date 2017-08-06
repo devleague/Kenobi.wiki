@@ -1,4 +1,5 @@
 Users will use github account for authentication
+_It could be cool is the quizzes are stored in GH_
 
 Cohort / class: cohort may be a bit too DL specific of a name
 Cohort should track start date, so questions can track when they are assigned.
