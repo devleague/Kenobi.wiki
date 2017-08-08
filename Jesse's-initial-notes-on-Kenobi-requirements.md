@@ -23,6 +23,7 @@ Code snippet (string with syntax coloring using highlight.js)
 **Quiz: A collection of questions**
 * Should be either predefined or ad-hoc.
 * Quizzes should be reviewable for pass rate at individual, cohort, all levels
+* Quizzes should be allowed to show results immediately to the student upon completion, or released by the instructor, to facilitate discussion.
 
 **Questions:**
 * Category: JS fundamentals, SQL, Node
@@ -42,6 +43,7 @@ Code snippet (string with syntax coloring using highlight.js)
 
 * Instructor:
   * List view of cohorts
+    * Instructors should be able to is active quizzes and have an indicator when all students are done.
   * List view of quizzes
   * List view of questions
   * List view of students	
