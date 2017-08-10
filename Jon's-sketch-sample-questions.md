@@ -22,3 +22,7 @@ d. middleware
 
 [ text box for your answer ]
 ```
+
+Question Type : Long Form answer
+
+Analyzer : provides a objective score based on what points were hit. scale 0 - 100
