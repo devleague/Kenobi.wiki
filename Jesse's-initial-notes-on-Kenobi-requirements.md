@@ -9,6 +9,7 @@ Organization: if the plan is to make the system white label we should add organi
 Roles
 * Student: can take quizzes
 * Editor: can create questions
+* TA: can deliver quiz
 * Instructor: can assemble questions into a quiz and administer quiz
 * Can assign students to a cohort
 * Admin: can add users to system and assign roles
