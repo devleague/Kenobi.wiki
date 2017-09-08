@@ -51,4 +51,4 @@ answer: {
   minCharacters: 10
 }
 ```
-Then `answer:` property with `userResponse would be stored in table that relates `Users` to Question `Answers`
+Then `answer:` property with `userResponse` would be stored in table that relates `Users` to Question `Answers`
