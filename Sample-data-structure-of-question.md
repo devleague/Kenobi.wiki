@@ -1,3 +1,6 @@
+This is an example of what the data may look like that generates the current `Functions` Quiz
+https://goo.gl/forms/nm729APEWEUgW9ry1
+
 ```javascript
 let questionStr = {
   score: 0, // default 0
