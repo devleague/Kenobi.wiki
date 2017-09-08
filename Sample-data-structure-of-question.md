@@ -32,7 +32,7 @@ function divide(a, b){
     type: 'multipleChoice',
     singleChoice: false,
     options: [
-      { text: 'add', correct: false },
+      { text: 'add', correct: false }, // we might need to allow weight or let it be calulated
       { text: 'subtract', correct: true },
       { text: 'multiply', correct: false, feedback: 'arguments can not start with a number' },
       { text: 'divide', correct: true }
