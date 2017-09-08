@@ -36,7 +36,10 @@
   type: 'multipleChoice'
   singleChoice: true, // will determine if radio or checkbox is rendered
   options: [
-    {}
+    {
+      { text: 'subtract', correct: true },
+      { text: 'multiply', correct: false, feedback: 'arguments can not start with a number' }
+    }
   ]
 }
 
