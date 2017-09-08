@@ -1,4 +1,4 @@
-```js
+```javascript
 let questionStr = {
   score: 0, // default 0
   required: true, // default true
