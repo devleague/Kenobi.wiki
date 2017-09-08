@@ -40,7 +40,7 @@ function divide(a, b){
   }
 }
 ```
-```js
+```javascript
 console.log(JSON.stringify(questionStr));
 ```
 ```json
