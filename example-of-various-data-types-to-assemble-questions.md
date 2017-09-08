@@ -1,4 +1,6 @@
+## Questions
 ```javascript
+// text
 {
   type: 'text',
   syntax: 'plain'
@@ -25,5 +27,24 @@
   title: 'something cool',
   url: 'https://someS3bucket.com'
   //maybe dimensions
+}
+```
+## Answers
+```javascript
+// mulitiple choice
+{
+  type: 'multipleChoice'
+  singleChoice: true, // will determine if radio or checkbox is rendered
+  options: [
+    {}
+  ]
+}
+
+{
+  type: 'shortAnswer',
+  text: '', // captured answer,
+  feedback: 'you might have answered like this.'
+  keywords: ['inheritance', 'encapsulation'] // this might be something we want to include.
+  minCharacters: 10
 }
 ```
